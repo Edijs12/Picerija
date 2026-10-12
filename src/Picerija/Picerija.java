@@ -1,7 +1,6 @@
 package Picerija;
 
 import java.util.Scanner;
-
 import javax.swing.JOptionPane;
 
 public class Picerija {
@@ -23,6 +22,7 @@ public class Picerija {
 		
 	}
 	
+		
 	public static void main(String[] args) {
 		
 		
@@ -36,10 +36,9 @@ public class Picerija {
 
 	            izvele = JOptionPane.showInputDialog(
 	            		"Picerija\n"
-	                    +"1 - Izveidot picu pasūtijumam\n"
-	                    + "2 - Saglabāt failā\n"
-	                    + "3 - Nolasīt datus no faila\n"
-	                    + "4 - Pasūtīt\n"
+	                    + "1 - Izveidot picu pasūtijumam un saglabāt failā\n"
+	                    + "2 - Nolasīt datus no faila\n"
+	                    + "3 - Pasūtīt\n"
 	                    +"^^ - Apturet");
 
 	            if(izvele == null)
@@ -48,27 +47,17 @@ public class Picerija {
 	            switch(izvele.toLowerCase()) {
 
 	                case "1":
-	                    Pica.izveletiesIzmeru();
-	                    Pica.pievienotPiedevu();
-	                    Pica.izveletiesMerci();
+	                    DarbsArFailu.saglabat();
 	                    break;
 	                    
 	                case "2":
-	                
+	                	DarbsArFailu.Nolasit();
 	                	break;
-	                
+	                	
 	                case "3":
 	                	
 	                	break;
-	                	
-	                case "4":
-	                	
-	                	break;
-	                	
-	                case "5":
-	                	
-	                	break;
-
+	                
 	               
 	                case "^^":
 	                    JOptionPane.showMessageDialog(null, "Programma apturēta", "Pazinojums",JOptionPane.INFORMATION_MESSAGE);

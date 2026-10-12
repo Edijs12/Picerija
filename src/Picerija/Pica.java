@@ -10,13 +10,15 @@ public class Pica {
 	
 	
 	
-static void pievienotPiedevu() {
+static String pievienotPiedevu() {
 	String piedevas;
 	
 	System.out.println("Izvēlies piedevas uz picas: ");
 	piedevas = scan.next();
 	
 	System.out.println("Veiksmīgi saglabāts!");
+	
+	return piedevas;
 }
 
 static int izveletiesIzmeru() {
@@ -30,13 +32,15 @@ static int izveletiesIzmeru() {
 	return izmers;
 }
 
-static void izveletiesMerci() {
+static String izveletiesMerci() {
 	String merce;
 	
 	System.out.println("Izvēlies Mērci uz picas: ");
 	merce = scan.next();
 	
 	System.out.println("Veiksmīgi saglabāts!");
+	
+	return merce;
 }
 
 static double aprekinatCenu() {
