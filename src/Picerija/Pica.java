@@ -1,30 +1,48 @@
 package Picerija;
 
+
+import java.util.Scanner;
+
+
+
 public class Pica {
+	static Scanner scan = new Scanner (System.in);
+	
+	
 	
 static void pievienotPiedevu() {
+	String piedevas;
 	
+	System.out.println("Izvēlies piedevas uz picas: ");
+	piedevas = scan.next();
+	
+	System.out.println("Veiksmīgi saglabāts!");
 }
 
 static int izveletiesIzmeru() {
+	int izmers;
+	do {
+	System.out.println("Ievadi picas izmēru (30 vai 42): ");
+	izmers = scan.nextInt();
+	}while(izmers != 30 && izmers != 42);
 	
-	return 0;
+	
+	return izmers;
 }
 
 static void izveletiesMerci() {
+	String merce;
 	
+	System.out.println("Izvēlies Mērci uz picas: ");
+	merce = scan.next();
+	
+	System.out.println("Veiksmīgi saglabāts!");
 }
 
 static double aprekinatCenu() {
+	double cena;
 	
 	return 0;
 }
-	public static void main(String[] args) {
-		String pica;
-		int izmers;
-		String pedevas;
-		String merce;
-		double cena;
+		
 	}
-
-}
