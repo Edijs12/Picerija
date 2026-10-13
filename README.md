@@ -18,7 +18,7 @@ Es taisu šo projektu, jo gribēju uztasīt picērijai mājaslapu no kā var pas
 
 
 
-![Picas_attels](https://miesnieks.lv/products-categories/picas/)
+![Picas_attels]([https://miesnieks.lv/products-categories/picas/](https://miesnieks.lv/wp-content/uploads/2025/09/4750174002268-hotdog-style-pica-salami-551g-scaled-e1758092113381-328x325.png))
 
 ---
 
