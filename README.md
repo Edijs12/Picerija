@@ -1,6 +1,6 @@
 # Picerija
 
-
+![Picas_attels](https://visit.valmiera.lv/content/uploads/2022/06/picerija_la_pizza_veloce_visitvalmiera-2.jpg)
 ---
 
 
@@ -18,7 +18,7 @@ Es taisu šo projektu, jo gribēju uztasīt picērijai mājaslapu no kā var pas
 
 
 
-![Picas_attels]([https://miesnieks.lv/products-categories/picas/](https://miesnieks.lv/wp-content/uploads/2025/09/4750174002268-hotdog-style-pica-salami-551g-scaled-e1758092113381-328x325.png))
+
 
 ---
 
@@ -36,7 +36,7 @@ Es taisu šo projektu, jo gribēju uztasīt picērijai mājaslapu no kā var pas
 
 # Ka instalet:📥✅
  - Uztaisi klonu -
- git clone https://github.com/IIm1s/atzimju-kalkulators
+ git clone https://github.com/Edijs12/Picerija.git
  - Atrodi workshop mape nokloneto projektu
  - Importe eclipse
 
