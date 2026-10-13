@@ -18,7 +18,7 @@ Es taisu šo projektu, jo gribēju uztasīt picērijai mājaslapu no kā var pas
 
 
 
-![Picas_attels]([https://www.prezentreklama.lv/images/products/PGt2056_01_128189721317.jpg](https://pizza-time.lv/product/ricotta-13/))
+![Picas_attels](https://miesnieks.lv/products-categories/picas/)
 
 ---
 
