@@ -28,7 +28,7 @@ Es taisu šo projektu, jo gribēju uztasīt picērijai mājaslapu no kā var pas
 - [x] Izveidotas klases
 - [x] Uztaisija, lai kaut kas strādā
 - [x] Uztaisīja JOptionPane
-- [ ] Uztaisija, lai viss strādā
+- [x] Uztaisija, lai viss strādā
 - [ ] Projekta ieviests jauns zars (branch)
 - [ ] Sapludinati zari un noverst merge konflikts 
 
@@ -43,4 +43,4 @@ Es taisu šo projektu, jo gribēju uztasīt picērijai mājaslapu no kā var pas
 ---
 
   ## Pedejais atjauninajums🔄
-Sis README bija pedejo reizi atjauninats [10/12/2026].
+Sis README bija pedejo reizi atjauninats [03/12/2026].
